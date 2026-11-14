@@ -1,5 +1,3 @@
-# Security and Privacy
-
 Review browser permission prompts and only run code or make requests to endpoints you trust. Widgets are executable content, not static documentation.
 
 ## Browser permissions
