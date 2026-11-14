@@ -1,5 +1,3 @@
-# Widget Reference
-
 Widgets are detected from a supported fenced-code language or from an API request line. They appear only when the extension is active on a GitHub repository page.
 
 ## API request
