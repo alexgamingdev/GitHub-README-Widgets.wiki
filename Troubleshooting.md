@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## No widget appears
 
 - Confirm the extension is enabled and loaded from the expected `dist/chromium` or `dist/firefox` package.
